@@ -13,12 +13,13 @@ my %morse = (
     '0'=>'-----', '1'=>'.----','2'=>'..---','3'=>'...--','4'=>'....-',
     '5'=>'.....', '6'=>'-....','7'=>'--...','8'=>'---..','9'=>'----.',
     '.'=>'.-.-.-', ','=>'--..--','?'=>'..--..','!' => '-.-.--',
-    '/'=>'-..-.',  ' '=>'/'   # use '/' for space
+    '/'=>'-..-.',  ' '=>' ' 
 );
 
 # Input 
-my $text = shift or die "Usage: $0 'text to encode'\n";
+#my $text = shift or die "Usage: $0 'text to encode'\n";
 
+my $text = join(' ', @ARGV) or die "Usage: $0 'plaintext'\n";
 # Convert to uppercase
 $text = uc $text;
 
